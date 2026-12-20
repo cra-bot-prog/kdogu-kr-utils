@@ -1,0 +1,24 @@
+{
+  "name": "kdogu-kr-utils",
+  "version": "1.0.0",
+  "description": "Zero-dependency Korean business registration number checksum validator and Hangul/Hanja currency formatter (일금 한글·한자 변환).",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  },
+  "keywords": [
+    "korea",
+    "korean",
+    "business-number",
+    "checksum",
+    "hangul",
+    "currency",
+    "사업자등록번호",
+    "금액한글변환"
+  ],
+  "homepage": "https://kdogu.com/tools/biz-number-won-helper/",
+  "license": "MIT"
+}
